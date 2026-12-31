@@ -1,0 +1,11 @@
+*.gguf
+*.bin
+*.bin.gz
+*.parquet
+*.npy
+.venv/
+__pycache__/
+metadata.csv
+demo_compact.json
+hotpot_doc_titles.json
+*.log
